@@ -1,25 +1,29 @@
-# standupbij1
-<h1 align="center">Hi 👋, I'm standupbij1</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&width=435&lines=Aspiring+Developer;Learning+to+Code;Building+Cool+Stuff" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00cc,100:3333ff&height=200&section=header&text=standupbij1&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Unreal%20Engine%20Game%20Developer&descAlignY=58&descSize=18" />
 </p>
 
-### 🚀 About Me
-- 🔭 I'm currently working on **my first projects**
-- 🌱 I'm learning **Python / JavaScript**
-- 💬 Ask me about **coding**
-- ⚡ Fun fact: **add something about you here**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Building+games+in+Unreal+Engine+%F0%9F%8E%AE;Level+up+every+day+%E2%9A%A1;Press+START+to+continue" />
+</p>
 
-### 🛠️ Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+### 🎮 Player Stats
+- 🕹️ Class: **Unreal Engine Developer**
+- 🔭 Current quest: **my first Unreal game**
+- 🌱 Learning: **Blueprints / C++**
+- ⚡ Power: **never giving up**
+
+### 🧰 Inventory
+![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### 📊 GitHub Stats
+### 📊 Scoreboard
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=standupbij1&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=standupbij1&layout=compact&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=standupbij1&show_icons=true&theme=synthwave&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=standupbij1&layout=compact&theme=synthwave&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3333ff,100:ff00cc&height=100&section=footer" />
 </p>
